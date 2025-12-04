@@ -1,0 +1,43 @@
+{
+  "vertical": [
+    {
+      "id": "1",
+      "color": "#ff0000",
+      "description": "Червоний",
+      "count": 2
+    },
+    {
+      "id": "2",
+      "color": "#ffff00",
+      "description": "Жовтий",
+      "count": 14
+    },
+    {
+      "id": "3",
+      "color": "#00ff00",
+      "description": "Зелений",
+      "count": 14
+    }
+  ],
+  "horizontal": [
+    {
+      "id": "1",
+      "color": "#ff0000",
+      "description": "Червоний",
+      "count": 15
+    },
+    {
+      "id": "2",
+      "color": "#ffff00",
+      "description": "Жовтий",
+      "count": 2
+    },
+    {
+      "id": "3",
+      "color": "#00ff00",
+      "description": "Зелений",
+      "count": 6
+    }
+  ],
+  "currentView": "vertical"
+}
